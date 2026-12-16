@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mesStyles.css">
+    <script src="controles.js"></script>
+</head>
+<body>
+    <form action="" method="post" onclick="return verif2()">
+        <fieldset>
+            <legend>Evaluation d'un modéle :</legend>
+            <p>N° Permis : <input type="text" id="numPermis" name="numPermis">
+                Modele testé : <select name="mod" id="mod">
+                                    <option>Choisir une ville</option>
+                                    <option value="IRIS">WALLIS IRIS</option>
+                                    <option value="619">WALLIS 619</option>
+                                    <option value="216">WALLIS 216</option>
+                                </select></p><br>
+            <p>Notes attribuées :</p><br>
+            <center><p>Sécurité : <input type="text" id="sec" name="sec"> 
+                Conduite : <input type="text" id="cond" name="cond">
+                Confort : <input type="text" id="conf" name="conf"></p></center><br>
+            <p>Je ne suis pas un robot : <input type="checkbox" id="nepasrobot"></p><br>
+            <p class="b"><input type="reset" value="Annuler"> <input type="submit" value="Valider"></p>  
+        </fieldset>
+    </form>
+</body>
+</html>

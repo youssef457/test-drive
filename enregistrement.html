@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="controles.js"></script>
+    <link rel="stylesheet" href="mesStyles.css">
+</head>
+<body>
+    <form action="" method="post" onsubmit="return verif1()">
+        <fieldset>
+            <legend>Enregistrement d'un testeur :</legend>
+            <table>
+                <tr>
+                    <td>N° Permis :</td>
+                    <td><input type="text" id="numPermis" name="numPermis" class="a"></td>
+                </tr>
+                <tr>
+                    <td>Nom:</td>
+                    <td><input type="text" id="nomPilote" name="nomPilote" class="a"></td>
+                </tr>
+                <tr>
+                    <td>Prénom :</td>
+                    <td><input type="text" id="prenomPilote" name="prenomPilote" class="a"></td>
+                </tr>
+                <tr>
+                    <td>Genre :</td>
+                    <td>
+                        <input type="radio" value="F" id="radF" name="Genre">Féminin
+                        <input type="radio" value="M" id="radM" name="Genre"> Masculin
+                    </td>
+                </tr>
+                <tr>
+                    <td>Ville:</td>
+                    <td>
+                        <select id="ville" name="ville">
+                            <option>Choisir une ville</option>
+                            <option value="1">Gafsa</option>
+                            <option value="2">Kef</option>
+                            <option value="3">Sousse</option>
+                            <option value="4">Tunis</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><input type="reset" value="Annuler">
+                    <input type="submit" value="Ajouter"></td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+</body>
+</html>
